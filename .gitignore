@@ -1,0 +1,15 @@
+venv/
+test/
+
+__pycache__/
+*.pyc
+
+db.sqlite3
+
+media/uploads/
+
+.vscode/
+
+.idea/
+
+.env

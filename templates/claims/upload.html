@@ -1,0 +1,140 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Insurance Claims Agent</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1> Autonomous Insurance Claims Processing Agent</h1>
+
+    <p style="text-align:center;">
+        Upload an FNOL document to extract claim details, validate mandatory fields,
+        classify the claim, and recommend the appropriate workflow.
+    </p>
+
+    <hr>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        {% csrf_token %}
+
+        <input type="file" name="document" required>
+
+        <br><br>
+
+        <button type="submit">
+            Upload Document
+        </button>
+
+    </form>
+
+    {% if success %}
+
+    <br>
+
+    <h3 class="success">
+        {{ success }}
+    </h3>
+
+    <p>
+        <strong>Uploaded File:</strong>
+        {{ filename }}
+    </p>
+
+    <hr>
+
+    <h2> Extracted Document</h2>
+
+    <pre>{{ text }}</pre>
+
+    <hr>
+
+    <h2> Extracted Fields</h2>
+
+    <table>
+
+        <tr>
+            <th>Field</th>
+            <th>Value</th>
+        </tr>
+
+        {% for key, value in fields.items %}
+
+        <tr>
+            <td>{{ key }}</td>
+            <td>{{ value }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <hr>
+
+    <h2>Missing Fields</h2>
+
+    {% if missing %}
+
+    <ul>
+
+        {% for field in missing %}
+
+        <li style="color:red;">
+            {{ field }}
+        </li>
+
+        {% endfor %}
+
+    </ul>
+
+    {% else %}
+
+    <p class="success">
+        No Missing Fields
+    </p>
+
+    {% endif %}
+
+    <hr>
+
+    <h2> Recommended Route</h2>
+
+    <h3 class="route">
+        {{ route }}
+    </h3>
+
+    <p>
+        <strong>Reason:</strong>
+        {{ reason }}
+    </p>
+
+    <hr>
+
+    <h2> JSON Output</h2>
+
+    <pre>{{ json_output }}</pre>
+
+    {% endif %}
+
+    <hr>
+
+    <p style="text-align:center;color:gray;">
+        <strong>Autonomous Insurance Claims Processing Agent</strong>
+        <br>
+        Built using Django • Python • pdfplumber
+    </p>
+
+</div>
+
+</body>
+
+</html>

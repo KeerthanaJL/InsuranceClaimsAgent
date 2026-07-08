@@ -1,0 +1,40 @@
+FIRST NOTICE OF LOSS (FNOL)
+
+Policy Number: POL-2026-1001
+Policyholder Name: Rahul Sharma
+Effective Dates: 01/01/2026 - 31/12/2026
+
+Incident Date: 15/06/2026
+Incident Time: 10:30 AM
+Location: MG Road, Bangalore
+
+Description:
+The insured vehicle was involved in a minor rear-end collision at a traffic signal. The front bumper was damaged.
+
+Claimant:
+Rahul Sharma
+
+Third Parties:
+Anil Kumar
+
+Contact Details:
+Mobile: 9876543210
+Email: rahul@example.com
+
+Asset Type:
+Car
+
+Asset ID:
+KA01AB1234
+
+Estimated Damage:
+18000
+
+Claim Type:
+Vehicle
+
+Attachments:
+Vehicle Photos, Driving License
+
+Initial Estimate:
+18000

@@ -1,0 +1,27 @@
+FIRST NOTICE OF LOSS (FNOL)
+
+Policy Number: POL-2026-1002
+Policyholder Name: Priya Singh
+Effective Dates: 01/01/2026 - 31/12/2026
+
+Incident Date: 21/06/2026
+Incident Time: 05:45 PM
+Location: Mysore Road, Bangalore
+
+Description:
+Vehicle slipped due to heavy rain.
+
+Claimant:
+Priya Singh
+
+Asset Type:
+Bike
+
+Asset ID:
+KA05CD4567
+
+Estimated Damage:
+12000
+
+Claim Type:
+Vehicle
